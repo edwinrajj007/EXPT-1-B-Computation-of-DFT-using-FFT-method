@@ -47,11 +47,11 @@ title('Phase Spectrum');
 
 
 ### CALCULATIONS:
-<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/7e35628b-a934-4f94-8397-2a5483424879" />
-<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/6e5c2c13-d31d-44c2-b08f-87800d3b1bf1" />
 
-<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/7e53742f-5d05-450f-8715-1f6573d0ecd7" />
+<img width="798" height="1324" alt="image" src="https://github.com/user-attachments/assets/4fd80c75-114a-4b24-8a90-8ad72bfa438a" />
+<img width="813" height="1428" alt="image" src="https://github.com/user-attachments/assets/22999765-6ffc-4bf5-ab3f-9d2b4d29d249" />
 
+<img width="826" height="1464" alt="image" src="https://github.com/user-attachments/assets/621da737-c548-4aaa-89e7-a15ffdc589ed" />
 
 
 
@@ -59,8 +59,8 @@ title('Phase Spectrum');
   
 ### SAMPLE OUTPUT:
 
-<img width="1449" height="1080" alt="image" src="https://github.com/user-attachments/assets/da922077-977d-4306-bb15-721a18dc5e8a" />
 
+<img width="1600" height="1206" alt="image" src="https://github.com/user-attachments/assets/55871077-b00b-465f-abfe-39e72d8925a7" />
 
 
 
